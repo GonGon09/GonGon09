@@ -1,84 +1,121 @@
-<!-- BANNER SUPERIOR (Você pode criar um no Canva de 1500x380px e hospedar no GitHub ou Imgur) -->
+<!-- ============================================================
+  README DE PERFIL DO GITHUB
+  1. Troque todos os "SEU_USUARIO" pelo seu username do GitHub
+  2. Edite os textos, links e a tech stack ao seu gosto
+============================================================ -->
+
+<!-- BANNER ANIMADO -->
 <div align="center">
-  <img src="LINK_DO_SEU_BANNER_AQUI.png" alt="Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=HELLO%20WORLD&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20profile&descAlignY=58&descSize=18" alt="Banner" width="100%"/>
+</div>
+
+<!-- TEXTO DIGITANDO -->
+<div align="center">
+  <a href="https://github.com/SEU_USUARIO">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+SEU+NOME+%F0%9F%91%8B;Desenvolvedor+Full+Stack;Apaixonado+por+Open+Source;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 </div>
 
 <br/>
 
-<!-- GIF FLUTUANDO À DIREITA + APRESENTAÇÃO -->
-<img align="right" width="280" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXN6Z3R4Z3R4Z3R4Z3R4Z3R4Z3R4Z3R4Z3R4Z3R4Z3R4/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer GIF"/>
-
-### 👋 OLÁ, EU SOU O SEU NOME!
-
-*Digital Craftsman (Developer / Programmer)*
-
-Sou um desenvolvedor apaixonado por tecnologia, focado em **[SUA ÁREA, ex: Desenvolvimento Full Stack / Backend / Frontend]** com experiência em **[SUAS PRINCIPAIS TECNOLOGIAS]**.
-
-- 🔭 Eterno estudante :)
-- 🌱 Atualmente estou aprendendo **[O QUE ESTÁ ESTUDANDO]**
-- 💬 Pergunte-me sobre **[SEUS ASSUNTOS FAVORITOS]**
-- ✍️ Escrevo artigos técnicos no **[SEU BLOG OU MEDIUM](https://seu-link.com)**
-- ❤️ Contribuindo com projetos Open Source.
-- 💻 Veja meu **[Portfólio](https://seu-portfolio.com)** para mais detalhes sobre mim.
-
-<!-- CONTADOR DE VISUALIZAÇÕES -->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO_GITHUB&label=PROFILE%20VIEWS&color=8A2BE2&style=flat-square" alt="Profile Views" />
-</p>
-
-<br clear="right"/>
-
----
-
-<h3 align="center">Tech stack & Latest blogs</h3>
-
-<!-- TABELA DIVIDIDA: ESQUERDA (ÍCONES) | DIREITA (APRENDIZADO E BLOGS) -->
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <!-- Nuvem de ícones (Você pode trocar os nomes das techs na URL abaixo) -->
-      <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,django,postgres,docker,git,github,vscode,figma,aws,linux,html,css&perline=4" alt="Tech Stack" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>Current Learning</h4>
-      <ul>
-        <li>Aprofundando conhecimentos em <b>[Tecnologia 1]</b>.</li>
-        <li>Explorando padrões avançados de <b>[Tecnologia 2]</b>.</li>
-        <li>Melhorando habilidades em cloud com <b>[AWS / Azure / Docker]</b>.</li>
-      </ul>
-      <h4>Latest Blog Posts</h4>
-      <ul>
-        <li>🔥 <a href="LINK_DO_POST_1">Título do seu artigo ou projeto 1</a></li>
-        <li>⚡ <a href="LINK_DO_POST_2">Título do seu artigo ou projeto 2</a></li>
-        <li>🚀 <a href="LINK_DO_POST_3">Título do seu artigo ou projeto 3</a></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-<h3 align="center">🏆 GitHub Trophies 🏆</h3>
-
+<!-- BADGES -->
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO_GITHUB&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=PROFILE+VIEWS&color=7B1FA2&style=flat-square" alt="Visualizações do perfil" />
+  <img src="https://img.shields.io/github/followers/SEU_USUARIO?label=Followers&style=flat-square&color=7B1FA2&logo=github" alt="Seguidores" />
+  <img src="https://img.shields.io/github/stars/SEU_USUARIO?label=Stars&style=flat-square&color=7B1FA2&logo=github" alt="Stars" />
 </div>
 
 ---
 
-<h3 align="center">📊 GitHub Stats 📊</h3>
+## 🧑‍💻 Eu sou o SEU NOME!
+
+*Artesão digital (Desenvolvedor / Programador)*
+
+Sou desenvolvedor Full Stack e entusiasta de Machine Learning, com grande paixão por Python, React, Node.js, Django, bancos de dados e visualização de dados.
+
+- ✨ Estudante da vida :)
+- 🌱 Atualmente aprendendo várias coisas, acredito que todo dia é uma oportunidade de aprender.
+- 🤝 Membro e moderador na [DEV Community](https://dev.to/)
+- 🧑‍🏫 Mentor na [Exercism](https://exercism.org/)
+- 📝 Escrevo blogs técnicos no [DEV](https://dev.to/)
+- 💜 Contribuindo para Open Source
+- 🌐 Visite meu [Portfólio](https://seusite.com) para mais detalhes sobre mim.
+
+---
+
+<div align="center">
+
+## 🛠️ Tech Stack & Últimos Blogs
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,django,html,css,tailwind,postgres,mysql,mongodb,docker,git,github,aws,figma,linux&perline=9" alt="Tech Stack" />
+
+</div>
 
 <table>
-  <tr>
-    <td width="50%" align="center">
-      <b>GitHub Stats</b><br/><br/>
-      <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-    </td>
-    <td width="50%" align="center">
-      <b>Streak Stats</b><br/><br/>
-      <img src="https://streak-stats.demolab.com/?user=SEU_USUARIO_GITHUB&theme=radical&hide_border=true" alt="Streak Stats" />
-    </td>
-  </tr>
+<tr>
+<td valign="top" width="50%">
+
+### 📚 Aprendendo Atualmente
+- Aprofundando meus conhecimentos em Machine Learning e IA.
+- Explorando padrões avançados de React e gerenciamento de estado.
+- Melhorando minhas habilidades em cloud computing com AWS e Azure.
+
+</td>
+<td valign="top" width="50%">
+
+### ✍️ Últimos Posts do Blog
+- [Título do seu post 1](https://dev.to/SEU_USUARIO)
+- [Título do seu post 2](https://dev.to/SEU_USUARIO)
+- [Título do seu post 3](https://dev.to/SEU_USUARIO)
+
+</td>
+</tr>
 </table>
+
+---
+
+<div align="center">
+
+## 🏆 GitHub Trophies 🏆
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=onedark&no-frame=true&no-bg=false&margin-w=10&margin-h=10&row=1&column=5" alt="GitHub Trophies" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats 📊
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=radical&hide_border=true" alt="Streak Stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=react-dark&hide_border=true&area=true" alt="Gráfico de atividade" width="100%" />
+
+</div>
+
+---
+
+<!-- CONTATO -->
+<div align="center">
+
+## 📫 Contato
+
+<a href="https://linkedin.com/in/SEU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://dev.to/SEU_USUARIO"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to" /></a>
+<a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Rodapé" />
+
+</div>
