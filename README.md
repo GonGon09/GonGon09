@@ -35,7 +35,7 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 ## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
-
+<br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./esfera_icones.gif">
   <source media="(prefers-color-scheme: light)" srcset="./esfera_icones.gif">
