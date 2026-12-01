@@ -122,8 +122,6 @@ Desenvolvimento e ferramentas
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GonGon09&bg_color=0D1117&color=39D353&line=238636&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" width="100%" />
-
 </div>
 
 ---
