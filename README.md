@@ -78,7 +78,6 @@ Desenvolvimento e ferramentas
   </tr>
 </table>
 </div>
----
 
 ## 🚀 Projetos em destaque
 
