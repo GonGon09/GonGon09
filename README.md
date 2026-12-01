@@ -49,7 +49,6 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino" />
 
 </div>
-<img width="700" height="625" alt="tech-orbit" src="https://github.com/user-attachments/assets/d88d2d8d-41bc-4527-b5e6-00bc7b34adaa" />
 
 ---
 
