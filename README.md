@@ -33,7 +33,7 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 ---
 
-🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
