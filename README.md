@@ -1,8 +1,6 @@
-
 <!-- ============================================================
   README DE PERFIL DO GITHUB — GonGon09
   Arquivo da animação orbital: ./assets/tech-orbit.gif
-  Substitua os campos [PREENCHER] antes de publicar.
 ============================================================ -->
 
 <!-- BANNER -->
@@ -37,24 +35,34 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 <div align="center">
 
-Front-end
+**Front-end**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 
-Back-end e banco de dados
+**Back-end e banco de dados**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase" />
 
-Desenvolvimento e ferramentas
+**Desenvolvimento e ferramentas**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino" />
+
+<br/><br/>
+
+<!-- ANIMAÇÃO DOS ÍCONES -->
+<img src="./assets/tech-orbit.gif" alt="Animação dos ícones de tecnologias e ferramentas" width="520" />
+
+<p>
+  <a href="./assets/esfera_icones_hd.mp4">Abrir vídeo original (MP4)</a>
+</p>
 
 </div>
 
 ---
 
 ## 📚 Áreas de estudo e interesse
-<div align="center" >
+
+<div align="center">
 <table>
   <tr>
     <td valign="top" width="50%">
@@ -113,8 +121,6 @@ Desenvolvimento e ferramentas
 <div align="center">
 
 ## 📊 GitHub Stats
-
-
 
 <br/><br/>
 
