@@ -44,7 +44,7 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 <div align="center">
   <h3>Minha stack em órbita</h3>
   <img src="./assets/tech-orbit.gif" alt="Animação das tecnologias orbitando um chip central" width="100%" />
-  <p><sub>JavaScript, React, Node.js, Python, C++, HTML, CSS, ESP32, PostgreSQL e Git.</sub></p>
+  <p><sub>JavaScript, React, Node.js, C++, HTML, CSS, ESP32, PostgreSQL e Git.</sub></p>
 </div>
 
 ### Outras ferramentas que utilizo
@@ -110,18 +110,6 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
     </td>
   </tr>
 </table>
-
----
-
-<div align="center">
-
-## 🏆 GitHub Trophies
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=GonGon09&theme=matrix&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=6" alt="Troféus do GitHub" />
-</a>
-
-</div>
 
 ---
 
