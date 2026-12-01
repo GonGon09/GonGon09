@@ -33,18 +33,22 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 ---
 
-## 🛠️ Tech Stack & Tecnologias
+🛠️ Tecnologias e ferramentas
 
 <div align="center">
-  <h3>Minha stack em órbita</h3>
-  <img src="./assets/tech-orbit.gif" alt="Animação das tecnologias orbitando um chip central" width="100%" />
-  <p><sub>JavaScript, React, Node.js, C++, HTML, CSS, ESP32, PostgreSQL e Git.</sub></p>
-</div>
 
-### Outras ferramentas que utilizo
+Front-end
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,reactnative,js,nodejs,express,html,css,tailwind,postgres,supabase,git,github,vscode,vercel,arduino,python" alt="Ícones das tecnologias e ferramentas" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+
+Back-end e banco de dados
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase" />
+
+Desenvolvimento e ferramentas
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino" />
+
 </div>
 
 ---
