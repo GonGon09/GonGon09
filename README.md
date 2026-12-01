@@ -47,7 +47,7 @@ Sou desenvolvedor Full Stack e entusiasta de Machine Learning, com grande paixã
 
 ## 🛠️ Tech Stack & Últimos Blogs
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,django,html,css,tailwind,postgres,mysql,mongodb,docker,git,github,aws,figma,linux&perline=9" alt="Tech Stack" />
+<img src="https://tech-stack.wontory.dev/api/orbit?text=Stack&slugs=python,javascript,typescript,react,nodedotjs,django,html5,css3,tailwindcss,postgresql,mysql,mongodb,docker,git,github,amazonwebservices,figma,linux" alt="Tech Stack" width="450" />
 
 </div>
 
