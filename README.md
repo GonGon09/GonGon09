@@ -17,12 +17,6 @@
   </a>
 </div>
 
-<div align="center">
-  <a href="https://github.com/GonGon09"><img src="https://img.shields.io/badge/GitHub-GonGon09-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-238636?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Foco em desenvolvimento" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-0D1117?style=for-the-badge&logo=github" alt="Sempre aprendendo" />
-</div>
-
 ---
 
 ## 🧑‍💻 Sobre mim
