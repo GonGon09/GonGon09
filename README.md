@@ -117,11 +117,9 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 ## 📊 GitHub Stats
 
-<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=GonGon09&theme=dark&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&hide_border=true" alt="Sequência de contribuições" />
 
-<br/><br/>
 
 </div>
 
