@@ -19,15 +19,11 @@
 <br/>
 
 <!-- BADGES -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=PROFILE+VIEWS&color=7B1FA2&style=flat-square" alt="Visualizações do perfil" />
-  <img src="https://img.shields.io/github/followers/SEU_USUARIO?label=Followers&style=flat-square&color=7B1FA2&logo=github" alt="Seguidores" />
-  <img src="https://img.shields.io/github/stars/SEU_USUARIO?label=Stars&style=flat-square&color=7B1FA2&logo=github" alt="Stars" />
-</div>
+
 
 ---
 
-## 🧑‍💻 Eu sou o SEU NOME!
+## 🧑‍💻 Eu sou o Gabriel Gonçalves De Lima
 
 *Artesão digital (Desenvolvedor / Programador)*
 
