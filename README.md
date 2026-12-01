@@ -52,9 +52,7 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 <!-- ANIMAÇÃO DOS ÍCONES -->
 <img src="./assets/tech-orbit.gif" alt="Animação dos ícones de tecnologias e ferramentas" width="520" />
 
-<p>
-  <a href="./assets/esfera_icones_hd.mp4">Abrir vídeo original (MP4)</a>
-</p>
+
 
 </div>
 
