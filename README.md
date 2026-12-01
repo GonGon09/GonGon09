@@ -36,18 +36,11 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 <div align="center">
 
-**Front-end**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-
-**Back-end e banco de dados**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase" />
-
-**Desenvolvimento e ferramentas**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./esfera_icones.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./esfera_icones.gif">
+  <img align="left" alt="GIF description" src="./esfera_icones.gif">
+</picture>
 </div>
 
 ---
