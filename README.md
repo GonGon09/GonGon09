@@ -41,7 +41,6 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 <h3 align="left">Current Learning</h3>
 <ul align="left">
-  <li> Estudante do 3º ano do ensino médio e de Análise e Desenvolvimento de Sistemas.</li>
   <li> Apaixonado por tecnologia e desenvolvimento de software, especialmente aplicações Web e Mobile.</li>
   <li> Desenvolvendo projetos com React, React Native, Node.js e Express.</li>
   <li> Explorando bancos de dados e integração de APIs com PostgreSQL e Supabase.</li>
