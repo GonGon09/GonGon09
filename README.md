@@ -50,6 +50,7 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 </ul>
 <br />
 <br />
+<br />
   
 
 ## <h2 align="center">📚 Áreas de estudo e interesse</h2> 
