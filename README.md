@@ -54,7 +54,7 @@ Desenvolvimento e ferramentas
 ---
 
 ## 📚 Áreas de estudo e interesse
-
+<div align="center" >
 <table>
   <tr>
     <td valign="top" width="50%">
@@ -77,7 +77,7 @@ Desenvolvimento e ferramentas
     </td>
   </tr>
 </table>
-
+</div>
 ---
 
 ## 🚀 Projetos em destaque
