@@ -1,3 +1,4 @@
+
 <!-- ============================================================
   README DE PERFIL DO GITHUB — GonGon09
   Arquivo da animação orbital: ./assets/tech-orbit.gif
@@ -47,14 +48,9 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,arduino" />
 
-<br/><br/>
-
-<!-- ANIMAÇÃO DOS ÍCONES -->
-<img src="./assets/tech-orbit.gif" alt="Animação dos ícones de tecnologias e ferramentas" width="520" />
-
-
-
 </div>
+
+https://github.com/user-attachments/assets/3ccc0b96-3967-411a-8cbf-140041415682
 
 ---
 
