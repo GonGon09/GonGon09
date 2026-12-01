@@ -114,8 +114,7 @@ Desenvolvimento e ferramentas
 
 ## 📊 GitHub Stats
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=GonGon09&show_icons=true&theme=dark&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=FFFFFF&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GonGon09&layout=compact&theme=dark&bg_color=0D1117&title_color=39D353&text_color=FFFFFF&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas" />
+
 
 <br/><br/>
 
