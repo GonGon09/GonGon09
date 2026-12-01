@@ -16,9 +16,8 @@
   </a>
 </div>
 
----
 
-## 🧑‍💻 Sobre mim
+## <h2 align="center">🧑‍💻 Sobre mim</h2> 
 
 Olá! Eu sou **Gabriel Gonçalves de Lima**, estudante do **3º ano do ensino médio** e de **Análise e Desenvolvimento de Sistemas**.
 
@@ -30,9 +29,9 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 - 🗄️ Experiência prática com APIs e bancos de dados.
 - 🌱 Sempre estudando e desenvolvendo novos projetos.
 
----
 
-<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2> 
+
+## <h2 align="center">🛠️ Ferramentas e Linguagens</h2> 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./esfera_icones.gif">
   <source media="(prefers-color-scheme: light)" srcset="./esfera_icones.gif">
@@ -52,20 +51,10 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 </ul>
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
   
 
-## 📚 Áreas de estudo e interesse
+## <h2 align="center">📚 Áreas de estudo e interesse</h2> 
+
 
 <div align="center">
 <table>
@@ -92,7 +81,8 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 </table>
 </div>
 
-## 🚀 Projetos em destaque
+## <h2 align="center">🚀 Projetos em destaque</h2> 
+
 
 <table>
   <tr>
@@ -137,7 +127,8 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 ---
 
-## 📫 Contato
+## <h2 align="center">📫 Contato</h2> 
+
 
 <div align="center">
 
