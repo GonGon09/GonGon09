@@ -55,6 +55,8 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 <br />
 <br />
 <br />
+<br />
+<br />
   
 
 ## 📚 Áreas de estudo e interesse
