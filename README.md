@@ -42,13 +42,13 @@ Tenho interesse em desenvolvimento de software, principalmente aplicações web 
 
 <h3 align="left">Current Learning</h3>
 <ul align="left">
-  <li>🎓 Estudante do 3º ano do ensino médio e de Análise e Desenvolvimento de Sistemas.</li>
-  <li>💻 Apaixonado por tecnologia e desenvolvimento de software, especialmente aplicações Web e Mobile.</li>
-  <li>⚙️ Desenvolvendo projetos com React, React Native, Node.js e Express.</li>
-  <li>🗄️ Explorando bancos de dados e integração de APIs com PostgreSQL e Supabase.</li>
-  <li>🔌 Interessado em IoT, ESP32, Arduino e integração entre hardware e software.</li>
-  <li>☕ Pretendo iniciar meus estudos em Java e aprofundar meus conhecimentos em Programação Orientada a Objetos.</li>
-  <li>🚀 Sempre buscando aprender novas tecnologias e transformar ideias em projetos reais.</li>
+  <li> Estudante do 3º ano do ensino médio e de Análise e Desenvolvimento de Sistemas.</li>
+  <li> Apaixonado por tecnologia e desenvolvimento de software, especialmente aplicações Web e Mobile.</li>
+  <li> Desenvolvendo projetos com React, React Native, Node.js e Express.</li>
+  <li> Explorando bancos de dados e integração de APIs com PostgreSQL e Supabase.</li>
+  <li> Interessado em IoT, ESP32, Arduino e integração entre hardware e software.</li>
+  <li> Pretendo iniciar meus estudos em Java e aprofundar meus conhecimentos em Programação Orientada a Objetos.</li>
+  <li> Sempre buscando aprender novas tecnologias e transformar ideias em projetos reais.</li>
 </ul>
 <br />
 <br />
